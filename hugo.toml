@@ -1,6 +1,6 @@
 baseURL = 'https://yarrd.co/'
 languageCode = 'en-GB'
-title = 'yarrd-site'
+title = 'yarrd'
 disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', 'robotsTXT']
 
 [module]
