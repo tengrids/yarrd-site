@@ -48,9 +48,6 @@ jobs:
       - name: Configure Pages
         id: pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
-          cname: yarrd.co
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
