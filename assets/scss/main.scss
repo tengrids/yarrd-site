@@ -1,0 +1,74 @@
+// Layout-only Bootstrap build: no component or typography styles.
+@import "../bootstrap/scss/functions";
+
+$font-family-sans-serif: Helvetica, "Helvetica Neue", Arial, sans-serif;
+$font-family-monospace: $font-family-sans-serif;
+
+@import "../bootstrap/scss/variables";
+@import "../bootstrap/scss/variables-dark";
+@import "../bootstrap/scss/maps";
+@import "../bootstrap/scss/mixins";
+@import "../bootstrap/scss/utilities";
+
+@import "../bootstrap/scss/root";
+@import "../bootstrap/scss/reboot";
+@import "../bootstrap/scss/containers";
+@import "../bootstrap/scss/grid";
+
+@import "../bootstrap/scss/utilities/api";
+
+/* Project styles. */
+.section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 1.5rem 0;
+}
+
+.section-title {
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  font-weight: 900;
+  letter-spacing: -0.07em;
+  line-height: 1;
+  line-height: calc(1cap + 4px);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0;
+  cursor: default;
+  user-select: none;
+  transition: gap 0.25s ease;
+}
+
+.brand:hover {
+  gap: 0.25em;
+}
+
+.brand-word {
+  display: flex;
+  align-items: baseline;
+  white-space: nowrap;
+}
+
+.brand-word-rest {
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-width 0.25s ease, opacity 0.25s ease;
+}
+
+.brand:hover .brand-word-rest {
+  max-width: 6em;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand,
+  .brand-word-rest {
+    transition: none;
+  }
+}

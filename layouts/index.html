@@ -1,0 +1,27 @@
+{{- $styles := resources.Get "scss/main.scss" | css.Sass (dict "transpiler" "libsass" "outputStyle" "compressed" "targetPath" "css/main.css") | fingerprint -}}
+{{- $js := resources.Get "bootstrap/js/bootstrap.bundle.min.js" | fingerprint -}}
+<!doctype html>
+<html lang="{{ site.LanguageCode }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.Title }}</title>
+    <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}">
+  </head>
+  <body>
+    <main class="container">
+      <section class="section">
+        <h1 class="section-title">
+          MANY SOURCES.<br>
+          ONE READER.<br>
+          ZERO NOISE.
+        </h1>
+        <span class="mt-auto fs-4">
+          <span class="brand"><span class="brand-word"><b>y</b><span class="brand-word-rest">et</span></span><span class="brand-word"><b>a</b><span class="brand-word-rest">nother</span></span><span class="brand-word"><b>r</b><span class="brand-word-rest">ss</span></span><span class="brand-word"><b>r</b><span class="brand-word-rest">eader</span></span><span class="brand-word"><b>d</b><span class="brand-word-rest">omain</span></span></span>
+          <span class="text-body-secondary">coming soon</span>
+        </span>
+      </section>
+    </main>
+    <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+  </body>
+</html>

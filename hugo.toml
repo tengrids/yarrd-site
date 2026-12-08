@@ -1,0 +1,18 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-GB'
+title = 'yarrd-site'
+disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', 'robotsTXT']
+
+[module]
+  [[module.mounts]]
+    source = 'node_modules/bootstrap/dist'
+    target = 'assets/bootstrap'
+  [[module.mounts]]
+    source = 'node_modules/bootstrap/scss'
+    target = 'assets/bootstrap/scss'
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'layouts'
+    target = 'layouts'

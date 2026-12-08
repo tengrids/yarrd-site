@@ -1,0 +1,12 @@
+{
+  "name": "yarrd-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "hugo server -D",
+    "build": "hugo"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9"
+  }
+}
