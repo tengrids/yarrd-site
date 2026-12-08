@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://yarrd.co/'
 languageCode = 'en-GB'
 title = 'yarrd-site'
 disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', 'robotsTXT']
@@ -16,3 +16,6 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', 'robotsTXT']
   [[module.mounts]]
     source = 'layouts'
     target = 'layouts'
+  [[module.mounts]]
+    source = 'static'
+    target = 'static'
