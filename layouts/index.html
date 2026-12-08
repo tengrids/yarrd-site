@@ -1,5 +1,4 @@
 {{- $styles := resources.Get "scss/main.scss" | css.Sass (dict "transpiler" "libsass" "outputStyle" "compressed" "targetPath" "css/main.css") | fingerprint -}}
-{{- $js := resources.Get "bootstrap/js/bootstrap.bundle.min.js" | fingerprint -}}
 <!doctype html>
 <html lang="{{ site.LanguageCode }}">
   <head>
@@ -22,6 +21,5 @@
         </span>
       </section>
     </main>
-    <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
   </body>
 </html>
