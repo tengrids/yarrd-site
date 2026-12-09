@@ -1,6 +1,7 @@
 baseURL = 'https://yarrd.co/'
 languageCode = 'en-GB'
 title = 'yarrd'
+disableHugoGeneratorInject = true
 disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', 'robotsTXT']
 
 [module]
